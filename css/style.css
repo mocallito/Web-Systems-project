@@ -1,0 +1,253 @@
+* {
+    margin: 0px;
+    padding: 0px;
+  }
+body
+{
+    background-color:#f4f4f4;
+    color:black;
+
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:medium;
+    font-weight: normal;/*can change to bold here or apply different weight*/
+    
+    /*same as above*/
+    font: normal medium Arial, Helvetica, sans-serif;
+
+    line-height: 1.5em;
+    margin:0;
+}
+.header {
+    
+}
+form, .content {
+    
+  }
+.input-group {
+    
+}
+.input-group label {
+    
+}
+.input-group input {
+    
+}
+.min-class-heter
+{
+    width:500px;/*using percent it will be more dynamic*/
+    margin:auto;
+}
+
+.button
+{
+    background-color: #333;
+    color: #fff;
+    padding:10px 15px;
+    border: none;
+}
+
+.button:hover
+{
+    background:red;
+    color:white;
+}
+
+a
+{
+    text-decoration: none;
+    color:#000;
+}
+
+a:hover
+{
+    color:red;
+}
+
+a:active
+{
+    color:mediumspringgreen;
+}
+
+a:visited
+{
+    
+}
+
+.box-1
+{
+    background-color:rgb(255,0,0);
+    color:#fff;
+    border: 8px mediumblue solid;/*solid to make it visible*/
+    border-bottom-width: 20px;
+    border-left-width: 20px;
+    border-left-style: dotted;
+}
+
+.box-2
+{
+    border: 8px mediumblue dotted;/*solid to make it visible*/
+    padding: 20px;
+    margin: 20px 0;
+}
+
+
+p
+{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    /*same as above*/
+    margin: 5px 10px;
+    /*same as above*/
+    margin: 5px 10px 5px 10px;
+
+    padding: 10px;
+}
+
+.box-1 h1
+{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 800px;
+    font-style: italic;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 0.5em;
+    word-spacing: 0.1em;
+}
+
+.categories
+{
+    border: 1px gray solid;
+    padding:10px;
+    border-radius:15px;
+}
+
+.categories h2
+{
+    text-align: center;
+}
+
+.categories ul
+{
+    padding:0;
+    padding-left: 30px;
+    list-style: square;/*the round point to the square*/
+}
+
+.categories li
+{
+    padding-bottom: 6px;
+    padding-bottom: dotted 1px #333;
+    list-style-image: url('../images/29x29.png');
+}
+
+.my-form
+{
+    padding: 20px;
+}
+
+.my-form.form-group
+{
+    padding-bottom:15px;
+}
+
+.my-form label
+{
+    display:block;/*make a whole new line for label by putting label in a block*/
+}
+
+.my-form input[type="text"], .my-form textarea/*the button is also input but [type="text"] makes it only the name field*/
+{
+    padding: 8px;
+    width: 100%;
+}
+
+.my-form input[type="submit"]/*same as the class .button, the class .button is the global one*/
+/*by writting here again, it overwrites the .button:hover*/
+{
+    background-color: #333;
+    color: #fff;
+    padding:10px 15px;
+    border: none;
+}
+
+.positioning-box
+{
+    width: 800px;
+    height: 500px;
+    margin-top:30px;
+    border: 1px solid black;
+    position: relative;
+    background-image: url('../images/lardy.png');
+    background-position: 100px 200px;/*push over 100px and down 200, will make it repeat to fill up the blank*/
+    background-repeat: no-repeat;
+    background-position: center center;/*center of the vertical, center of the horizontal*/
+}
+
+.positioning-box h1
+{
+    position:absolute;/*this makes the entire page as container, just example*/
+    top:100px;
+    left:200px;
+}
+
+.positioning-box h2
+{
+    position:absolute;
+    bottom:40px;
+    right:100px;
+}
+
+.fix-me/*fix to the page so that it follows the user when they scroll*/
+{
+    position:fixed;
+    top: 400px;
+}
+
+.under-fix-me/*fix to the page so that it follows the user when they scroll*/
+{
+    position:fixed;
+    top: 450px;
+}
+
+.last-fix-button/*fix to the page so that it follows the user when they scroll*/
+{
+    position:fixed;
+    top: 500px;
+}
+
+.my-list li:first-child/*pseudo class*/
+{
+    background: red;
+}
+
+.my-list li:last-child/*pseudo class*/
+{
+    background: blue;
+}
+
+.my-list li:nth-child(5)/*pseudo class*/
+{
+    background: yellow;
+}
+.btn {
+
+  }
+  .error {
+    border: 1px solid #a94442; 
+    color: #a94442; 
+    /*
+    width: 92%; 
+    margin: 0px auto; 
+    padding: 10px; 
+    
+    
+    background: #f2dede; 
+    border-radius: 5px; 
+    text-align: left;
+    */
+  }
+  .success {
+
+  }  

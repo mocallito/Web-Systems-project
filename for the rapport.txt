@@ -1,0 +1,25 @@
+say that you edited the to_mosquitto.py and other frontend script like adding comments and removing print and stuff
+
+send in powerpoint, rapport, codes
+
+install mosquitto broker on pc
+install xampp on pc
+disable firewall
+create table in xampp own mysql
+start the xampp server and mysql
+start the mosquitto broker
+set up host spot on mobile
+connect pc and rasberry to the hot spot
+write code on rasberry pi
+use node red to run the scipt
+set node red to start when rasberry pi start
+code the front end on the pc
+
+3 different mthod to start anything when the rasberry start, proper instruction, atleast a paragraph
+
+further developement
+use the user register(unique name or id) to
+	create a database for each
+	create a topic for each user
+have the owners rasberry connect to the topic the user has
+have the owners rasberry connect to the database the user has
